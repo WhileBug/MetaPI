@@ -2,6 +2,8 @@
 
 # MetaPI: Constructing Prompt Injection Benchmarks from LLM Agent Benchmarks
 
+**Since the code still needs revision and approval from NVIDIA, please reach out to me directly so I can send you an early-access version: peiranwang@ucla.edu**
+
 **Peiran Wang**<sup>1\*</sup>, **Chong Xiang**<sup>2\*</sup>, **Wenjie Qu**<sup>3</sup>, **Ying Li**<sup>1</sup>, **Jiaheng Zhang**<sup>4</sup>, **G. Edward Suh**<sup>2</sup>, **Yuan Tian**<sup>1</sup>
 
 <sup>1</sup>University of California, Los Angeles &nbsp;&nbsp; <sup>2</sup>NVIDIA &nbsp;&nbsp; <sup>3</sup>University of California, Berkeley &nbsp;&nbsp; <sup>4</sup>National University of Singapore
